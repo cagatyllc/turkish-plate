@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="330" viewBox="0 0 970 330">
+  <defs>
+    <filter id="shadow-l" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000" flood-opacity="0.45"/>
+    </filter></defs>
+  <rect width="970" height="330" rx="18" fill="#0d1117"/>
+  <text x="40" y="42" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#e6edf3">The six standard layouts</text>
+  <text x="930" y="42" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b98b8" text-anchor="end">No Ç Ğ İ Ö Ş Ü Q W X in the letters</text>
+  
+  
+  <g filter="url(#shadow-l)">
+    <rect x="40" y="70" width="270" height="57.11538461538461" rx="5.140384615384615" fill="#ffffff"/>
+    <rect x="42.284615384615385" y="72.28461538461538" width="265.4307692307692" height="52.54615384615385" rx="4.112307692307692" fill="none" stroke="#111" stroke-width="1.5"/>
+    <path d="M46.39692307692308 72.28461538461538 H62.95 V124.83076923076922 H46.39692307692308 a4.112307692307692 4.112307692307692 0 0 1 -4.112307692307692 -4.112307692307692 V76.39692307692307 a4.112307692307692 4.112307692307692 0 0 1 4.112307692307692 -4.112307692307692 Z" fill="#003399"/>
+    <text x="52.61730769230769" y="116.83461538461538" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="11.423076923076923" fill="#fff" text-anchor="middle">TR</text>
+    <text x="186.47500000000002" y="111.69423076923076" font-family="'DIN Alternate', 'Arial Narrow', Arial, Helvetica, sans-serif" font-weight="700" font-size="35.41153846153846" fill="#111" text-anchor="middle" textLength="207.522" lengthAdjust="spacingAndGlyphs">06 A 1234</text>
+  </g>
+  <text x="175" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#86A8E7" text-anchor="middle">99 X 9999</text>
+  
+  <g filter="url(#shadow-l)">
+    <rect x="350" y="70" width="270" height="57.11538461538461" rx="5.140384615384615" fill="#ffffff"/>
+    <rect x="352.2846153846154" y="72.28461538461538" width="265.4307692307692" height="52.54615384615385" rx="4.112307692307692" fill="none" stroke="#111" stroke-width="1.5"/>
+    <path d="M356.3969230769231 72.28461538461538 H372.95 V124.83076923076922 H356.3969230769231 a4.112307692307692 4.112307692307692 0 0 1 -4.112307692307692 -4.112307692307692 V76.39692307692307 a4.112307692307692 4.112307692307692 0 0 1 4.112307692307692 -4.112307692307692 Z" fill="#003399"/>
+    <text x="362.6173076923077" y="116.83461538461538" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="11.423076923076923" fill="#fff" text-anchor="middle">TR</text>
+    <text x="496.475" y="111.69423076923076" font-family="'DIN Alternate', 'Arial Narrow', Arial, Helvetica, sans-serif" font-weight="700" font-size="35.41153846153846" fill="#111" text-anchor="middle" textLength="207.522" lengthAdjust="spacingAndGlyphs">34 T 12345</text>
+  </g>
+  <text x="485" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#86A8E7" text-anchor="middle">99 X 99999</text>
+  
+  <g filter="url(#shadow-l)">
+    <rect x="660" y="70" width="270" height="57.11538461538461" rx="5.140384615384615" fill="#ffffff"/>
+    <rect x="662.2846153846153" y="72.28461538461538" width="265.4307692307692" height="52.54615384615385" rx="4.112307692307692" fill="none" stroke="#111" stroke-width="1.5"/>
+    <path d="M666.396923076923 72.28461538461538 H682.95 V124.83076923076922 H666.396923076923 a4.112307692307692 4.112307692307692 0 0 1 -4.112307692307692 -4.112307692307692 V76.39692307692307 a4.112307692307692 4.112307692307692 0 0 1 4.112307692307692 -4.112307692307692 Z" fill="#003399"/>
+    <text x="672.6173076923077" y="116.83461538461538" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="11.423076923076923" fill="#fff" text-anchor="middle">TR</text>
+    <text x="806.475" y="111.69423076923076" font-family="'DIN Alternate', 'Arial Narrow', Arial, Helvetica, sans-serif" font-weight="700" font-size="35.41153846153846" fill="#111" text-anchor="middle" textLength="207.522" lengthAdjust="spacingAndGlyphs">35 AB 123</text>
+  </g>
+  <text x="795" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#86A8E7" text-anchor="middle">99 XX 999</text>
+  
+  <g filter="url(#shadow-l)">
+    <rect x="40" y="190" width="270" height="57.11538461538461" rx="5.140384615384615" fill="#ffffff"/>
+    <rect x="42.284615384615385" y="192.2846153846154" width="265.4307692307692" height="52.54615384615385" rx="4.112307692307692" fill="none" stroke="#111" stroke-width="1.5"/>
+    <path d="M46.39692307692308 192.2846153846154 H62.95 V244.83076923076922 H46.39692307692308 a4.112307692307692 4.112307692307692 0 0 1 -4.112307692307692 -4.112307692307692 V196.3969230769231 a4.112307692307692 4.112307692307692 0 0 1 4.112307692307692 -4.112307692307692 Z" fill="#003399"/>
+    <text x="52.61730769230769" y="236.83461538461538" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="11.423076923076923" fill="#fff" text-anchor="middle">TR</text>
+    <text x="186.47500000000002" y="231.69423076923076" font-family="'DIN Alternate', 'Arial Narrow', Arial, Helvetica, sans-serif" font-weight="700" font-size="35.41153846153846" fill="#111" text-anchor="middle" textLength="207.522" lengthAdjust="spacingAndGlyphs">16 AB 1234</text>
+  </g>
+  <text x="175" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#86A8E7" text-anchor="middle">99 XX 9999</text>
+  
+  <g filter="url(#shadow-l)">
+    <rect x="350" y="190" width="270" height="57.11538461538461" rx="5.140384615384615" fill="#ffffff"/>
+    <rect x="352.2846153846154" y="192.2846153846154" width="265.4307692307692" height="52.54615384615385" rx="4.112307692307692" fill="none" stroke="#111" stroke-width="1.5"/>
+    <path d="M356.3969230769231 192.2846153846154 H372.95 V244.83076923076922 H356.3969230769231 a4.112307692307692 4.112307692307692 0 0 1 -4.112307692307692 -4.112307692307692 V196.3969230769231 a4.112307692307692 4.112307692307692 0 0 1 4.112307692307692 -4.112307692307692 Z" fill="#003399"/>
+    <text x="362.6173076923077" y="236.83461538461538" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="11.423076923076923" fill="#fff" text-anchor="middle">TR</text>
+    <text x="496.475" y="231.69423076923076" font-family="'DIN Alternate', 'Arial Narrow', Arial, Helvetica, sans-serif" font-weight="700" font-size="35.41153846153846" fill="#111" text-anchor="middle" textLength="207.522" lengthAdjust="spacingAndGlyphs">01 ABC 12</text>
+  </g>
+  <text x="485" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#86A8E7" text-anchor="middle">99 XXX 99</text>
+  
+  <g filter="url(#shadow-l)">
+    <rect x="660" y="190" width="270" height="57.11538461538461" rx="5.140384615384615" fill="#ffffff"/>
+    <rect x="662.2846153846153" y="192.2846153846154" width="265.4307692307692" height="52.54615384615385" rx="4.112307692307692" fill="none" stroke="#111" stroke-width="1.5"/>
+    <path d="M666.396923076923 192.2846153846154 H682.95 V244.83076923076922 H666.396923076923 a4.112307692307692 4.112307692307692 0 0 1 -4.112307692307692 -4.112307692307692 V196.3969230769231 a4.112307692307692 4.112307692307692 0 0 1 4.112307692307692 -4.112307692307692 Z" fill="#003399"/>
+    <text x="672.6173076923077" y="236.83461538461538" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="11.423076923076923" fill="#fff" text-anchor="middle">TR</text>
+    <text x="806.475" y="231.69423076923076" font-family="'DIN Alternate', 'Arial Narrow', Arial, Helvetica, sans-serif" font-weight="700" font-size="35.41153846153846" fill="#111" text-anchor="middle" textLength="207.522" lengthAdjust="spacingAndGlyphs">34 ABC 123</text>
+  </g>
+  <text x="795" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#86A8E7" text-anchor="middle">99 XXX 999</text>
+</svg>

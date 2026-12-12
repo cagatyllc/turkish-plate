@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <rect width="900" height="420" rx="14" fill="#0d1117" stroke="#2a3350"/>
+  <path d="M0 14 a14 14 0 0 1 14 -14 H886 a14 14 0 0 1 14 14 V44 H0 Z" fill="#161b2e"/>
+  <circle cx="26" cy="22" r="7" fill="#ff5f57"/>
+  <circle cx="50" cy="22" r="7" fill="#febc2e"/>
+  <circle cx="74" cy="22" r="7" fill="#28c840"/>
+  <text x="450" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b98b8" text-anchor="middle">node — turkish-plate</text>
+  <text x="40" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" xml:space="preserve"><tspan fill="#91EAE4">&gt; </tspan><tspan fill="#e6edf3">formatPlate("34abc123")</tspan></text>
+  <text x="64" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#7ee787" xml:space="preserve">'34 ABC 123'</text>
+  <text x="40" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" xml:space="preserve"><tspan fill="#91EAE4">&gt; </tspan><tspan fill="#e6edf3">formatPlate("tr-06-ab-1234")</tspan></text>
+  <text x="64" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#7ee787" xml:space="preserve">'06 AB 1234'</text>
+  <text x="40" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" xml:space="preserve"><tspan fill="#91EAE4">&gt; </tspan><tspan fill="#e6edf3">getPlateProvince("35 AB 123")</tspan></text>
+  <text x="64" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#7ee787" xml:space="preserve">'İzmir'</text>
+  <text x="40" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" xml:space="preserve"><tspan fill="#91EAE4">&gt; </tspan><tspan fill="#e6edf3">validatePlate("34 ÇA 123")</tspan></text>
+  <text x="64" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#ff7b72" xml:space="preserve">{ valid: false, error: 'INVALID_LETTER' }</text>
+  <text x="40" y="348" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" xml:space="preserve"><tspan fill="#91EAE4">&gt; </tspan><tspan fill="#e6edf3">validatePlate("82 A 1234")</tspan></text>
+  <text x="64" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#ff7b72" xml:space="preserve">{ valid: false, error: 'UNKNOWN_PROVINCE' }</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="352" viewBox="0 0 1000 352">
+  <defs>
+    <!-- userSpaceOnUse so the straight middle line still gets a stroke -->
+    <linearGradient id="arrow" gradientUnits="userSpaceOnUse" x1="378" y1="0" x2="560" y2="0">
+      <stop offset="0" stop-color="#7F7FD5"/>
+      <stop offset="1" stop-color="#91EAE4"/>
+    </linearGradient>
+    <marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#91EAE4"/>
+    </marker>
+    
+    <filter id="shadow-n" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="352" rx="18" fill="#0d1117"/>
+  <text x="40" y="44" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#e6edf3">Whatever people type…</text>
+  <text x="600" y="44" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#e6edf3">…one clean plate</text>
+  
+    <rect x="40" y="62" width="330" height="42" rx="10" fill="#11182a" stroke="#2a3350"/>
+    <text x="60" y="89" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#f2cc60" xml:space="preserve">"34abc123"</text>
+    <path d="M378 83 C 470 83, 470 187, 560 187" fill="none" stroke="url(#arrow)" stroke-width="2" opacity="0.8"/>
+    <rect x="40" y="114" width="330" height="42" rx="10" fill="#11182a" stroke="#2a3350"/>
+    <text x="60" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#f2cc60" xml:space="preserve">"34-ABC-123"</text>
+    <path d="M378 135 C 470 135, 470 187, 560 187" fill="none" stroke="url(#arrow)" stroke-width="2" opacity="0.8"/>
+    <rect x="40" y="166" width="330" height="42" rx="10" fill="#11182a" stroke="#2a3350"/>
+    <text x="60" y="193" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#f2cc60" xml:space="preserve">"TR 34 abc 123"</text>
+    <path d="M378 187 C 470 187, 470 187, 560 187" fill="none" stroke="url(#arrow)" stroke-width="2" opacity="0.8"/>
+    <rect x="40" y="218" width="330" height="42" rx="10" fill="#11182a" stroke="#2a3350"/>
+    <text x="60" y="245" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#f2cc60" xml:space="preserve">"  34   ABC  123 "</text>
+    <path d="M378 239 C 470 239, 470 187, 560 187" fill="none" stroke="url(#arrow)" stroke-width="2" opacity="0.8"/>
+    <rect x="40" y="270" width="330" height="42" rx="10" fill="#11182a" stroke="#2a3350"/>
+    <text x="60" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#f2cc60" xml:space="preserve">"34.abc.123"</text>
+    <path d="M378 291 C 470 291, 470 187, 560 187" fill="none" stroke="url(#arrow)" stroke-width="2" opacity="0.8"/>
+  <path d="M560 187 H592" stroke="#91EAE4" stroke-width="2" marker-end="url(#head)"/>
+  
+  <g filter="url(#shadow-n)">
+    <rect x="604" y="142" width="360" height="76.15384615384615" rx="6.853846153846153" fill="#ffffff"/>
+    <rect x="607.0461538461539" y="145.04615384615386" width="353.9076923076923" height="70.06153846153846" rx="5.483076923076922" fill="none" stroke="#111" stroke-width="1.9038461538461537"/>
+    <path d="M612.5292307692308 145.04615384615386 H634.6 V215.1076923076923 H612.5292307692308 a5.483076923076922 5.483076923076922 0 0 1 -5.483076923076922 -5.483076923076922 V150.52923076923076 a5.483076923076922 5.483076923076922 0 0 1 5.483076923076922 -5.483076923076922 Z" fill="#003399"/>
+    <text x="620.8230769230769" y="204.44615384615383" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="15.23076923076923" fill="#fff" text-anchor="middle">TR</text>
+    <text x="799.3" y="197.59230769230768" font-family="'DIN Alternate', 'Arial Narrow', Arial, Helvetica, sans-serif" font-weight="700" font-size="47.21538461538461" fill="#111" text-anchor="middle" textLength="276.69599999999997" lengthAdjust="spacingAndGlyphs">34 ABC 123</text>
+  </g>
+  <text x="784" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#7ee787" text-anchor="middle">İstanbul  ✓</text>
+</svg>

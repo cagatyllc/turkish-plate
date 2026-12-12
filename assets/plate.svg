@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="150" viewBox="0 0 560 150">
+  <defs>
+    <filter id="shadow-p" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.35"/>
+    </filter></defs>
+  
+  <g filter="url(#shadow-p)">
+    <rect x="20" y="18" width="520" height="110" rx="9.9" fill="#ffffff"/>
+    <rect x="24.4" y="22.4" width="511.2" height="101.2" rx="7.920000000000001" fill="none" stroke="#111" stroke-width="2.75"/>
+    <path d="M32.32 22.4 H64.2 V123.6 H32.32 a7.920000000000001 7.920000000000001 0 0 1 -7.920000000000001 -7.920000000000001 V30.32 a7.920000000000001 7.920000000000001 0 0 1 7.920000000000001 -7.920000000000001 Z" fill="#003399"/>
+    <text x="44.3" y="108.19999999999999" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#fff" text-anchor="middle">TR</text>
+    <text x="302.1" y="98.3" font-family="'DIN Alternate', 'Arial Narrow', Arial, Helvetica, sans-serif" font-weight="700" font-size="68.2" fill="#111" text-anchor="middle" textLength="399.67199999999997" lengthAdjust="spacingAndGlyphs">34 ABC 123</text>
+  </g>
+</svg>
