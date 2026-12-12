@@ -1,0 +1,52 @@
+{
+  "name": "turkish-plate",
+  "version": "1.0.0",
+  "description": "Validate, normalize and format Turkish vehicle licence plates, and look up the province.",
+  "keywords": [
+    "turkey",
+    "turkish",
+    "plate",
+    "plaka",
+    "license-plate",
+    "licence-plate",
+    "validation",
+    "typescript"
+  ],
+  "author": "Çağatay Lüleci <cagatay@otoemsal.com> (https://github.com/cagatyllc)",
+  "license": "MIT",
+  "homepage": "https://github.com/cagatyllc/turkish-plate#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cagatyllc/turkish-plate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cagatyllc/turkish-plate/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
